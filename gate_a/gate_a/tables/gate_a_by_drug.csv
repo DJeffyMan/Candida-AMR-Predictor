@@ -1,0 +1,7 @@
+drug,n,n_resistant,pct_resistant,auc_combined,auc_gemme,auc_ddG,auc_dist_HEM,best_single,delta
+Fluco,3762,914,24.3,0.666,0.627,0.548,0.583,gemme,0.039
+Itra,3762,980,26.0,0.649,0.629,0.555,0.561,gemme,0.02
+Vorico,3762,1018,27.1,0.639,0.61,0.54,0.573,gemme,0.029
+Posaco,3762,980,26.0,0.643,0.634,0.553,0.546,gemme,0.009
+Isa,3762,992,26.4,0.64,0.617,0.537,0.559,gemme,0.023
+Clotri,3762,861,22.9,0.641,0.636,0.563,0.54,gemme,0.005

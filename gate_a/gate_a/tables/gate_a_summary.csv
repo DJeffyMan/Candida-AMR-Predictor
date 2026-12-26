@@ -1,0 +1,6 @@
+model,auc_pooled,auc_ci_low,auc_ci_high,avg_precision
+Combined logistic regression (GEMME + FoldX ddG + distance to heme),0.667,0.613,0.712,0.351
+Single feature: gemme,0.627,0.586,0.665,0.303
+Single feature: ddG,0.548,0.5,0.596,0.262
+Single feature: dist_HEM,0.583,0.52,0.645,0.288
+Random (prevalence),0.5,,,0.243
